@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building Image</title>
+    <style>
+        body {
+            background-color: #f2f2f2;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        img {
+            margin-top: 30px;
+            width: 80%;
+            max-width: 800px;
+            border: 3px solid #ccc;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Beautiful Building Image</h1>
+    <img src="https://public.app/_next/image?url=https%3A%2F%2Fstatic.inshorts.com%2Fpublic%2Fimages%2Fv1%2Fvariants%2Fjpg%2Fm%2F2025%2F07_jul%2F15_tue%2Fimg_1752577461754_872.jpg&w=384&q=75" alt="Building Image">
+</body>
+</html>
